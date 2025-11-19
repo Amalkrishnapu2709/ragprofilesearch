@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Amit Kumar",
+    "skills": "Python, Django, REST API",
+    "experience": "3 years as a backend developer"
+  },
+  {
+    "name": "Meera Nair",
+    "skills": "React, Node.js, UI/UX",
+    "experience": "2 years in frontend development"
+  },
+  {
+    "name": "Rahul Singh",
+    "skills": "Machine Learning, Python, Data Science",
+    "experience": "1 year experience building ML models"
+  },  {
+    "name": "Amal Krishna",
+    "email": "amal@example.com",
+    "skills": "Python, Machine Learning, FastAPI, RAG",
+    "experience": "AI Engineer Intern at Orants AI"
+  },
+  {
+    "name": "Sarah Thomas",
+    "email": "sarah@example.com",
+    "skills": "React, Node.js, Next.js",
+    "experience": "Frontend Developer 2 years"
+  },
+  {
+    "name": "Rahul M",
+    "email": "rahul@example.com",
+    "skills": "Data Analysis, Pandas, SQL",
+    "experience": "Data Analyst 1 year"
+  }
+]
